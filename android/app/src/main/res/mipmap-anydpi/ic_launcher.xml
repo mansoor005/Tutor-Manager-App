@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icon for Android 7.0-7.1, which has no adaptive icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#7CB342" android:pathData="M4,54 a50,50 0 1,0 100,0 a50,50 0 1,0 -100,0 Z"/>
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.8" android:scaleY="0.8">
+        <!-- Mortarboard -->
+        <path android:fillColor="#FFFFFF" android:pathData="M54,24 L86,37 L54,50 L22,37 Z"/>
+        <!-- Cap -->
+        <path android:fillColor="#FFFFFF" android:pathData="M36,44 L36,55 C36,62 72,62 72,55 L72,44 L54,51.3 Z"/>
+        <!-- Tassel -->
+        <path android:fillColor="#FFFFFF" android:pathData="M79,38 L81,38 L81,53 L79,53 Z"/>
+        <path android:fillColor="#FFFFFF" android:pathData="M77,55 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z"/>
+        <!-- Check badge -->
+        <path android:fillColor="#FFFFFF" android:strokeColor="#7CB342" android:strokeWidth="2.5"
+            android:pathData="M55,70 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 Z"/>
+        <path android:fillColor="#00000000" android:strokeColor="#7CB342" android:strokeWidth="3.5"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M62,70.5 L66.5,75 L74.5,66"/>
+    </group>
+</vector>
